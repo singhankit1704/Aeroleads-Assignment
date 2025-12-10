@@ -1,0 +1,22 @@
+# Put one full LinkedIn profile URL per line (example placeholders below).
+# Replace these placeholder URLs with real public profile URLs you are allowed to access.
+https://www.linkedin.com/in/khalil-haider-khan-85038297/
+https://www.linkedin.com/in/jazib-ijaz-a0356635/
+https://www.linkedin.com/in/yashwanth-m-7769ba321/
+https://www.linkedin.com/in/hemantha-r-28a38427b/
+https://www.linkedin.com/in/swaroop-s-76a9a015/
+https://www.linkedin.com/in/karthik-g-083b4b323/
+https://www.linkedin.com/in/pavan-kumar-g-799718244/
+https://www.linkedin.com/in/g-pavan-kumar-082ba5294/
+https://www.linkedin.com/in/piyush-palande-b5194238a/
+https://www.linkedin.com/in/sayali-y-187813205/
+https://www.linkedin.com/in/vemavarapu-sri-praharshitha-b2ab601a6/
+https://www.linkedin.com/in/arijitichikundu/
+https://www.linkedin.com/in/shawn-casey/
+https://www.linkedin.com/in/shubham-chaurasia7/
+https://www.linkedin.com/in/abhi4gupta/
+https://www.linkedin.com/in/aggarwal-vinay/
+https://www.linkedin.com/in/bhanubhandari99/
+https://www.linkedin.com/in/aashia/
+https://www.linkedin.com/in/komal-agrawal-2b521235/
+https://www.linkedin.com/in/deveshdayal/
